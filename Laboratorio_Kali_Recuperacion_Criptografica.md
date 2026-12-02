@@ -1,7 +1,7 @@
 # Laboratorio en Kali · El HSM cayó: recuperen el cierre financiero
 
 **Módulo 10 · Sesión 2 · Gestión de claves**  
-**Duración:** 55–60 minutos. **Equipos:** 3 personas.
+**Duración:** 55–60 minutos.
 
 ## Misión · 5 min
 
